@@ -1,0 +1,39 @@
+<th:block xmlns:th="http://www.w3.org/1999/xhtml">
+    <div class="container justify-content-center mt-3">
+        <div class="jumbotron jumbotron-background d-flex justify-content-center">
+            <div class="container">
+
+                <div class="col-md-12 d-flex justify-content-center">
+                    <h1 class="myBackgroundColor">Export Attractions</h1>
+                </div>
+
+                <hr class="hr-background my-hr"/>
+
+                <div class="col-md-12 d-flex justify-content-center text-center">
+                    <h4 class="myBackgroundColor">
+                        All attractions that represent a historical or archaeological site
+                        with elevation greater than or equal to 300m.
+                    </h4>
+                </div>
+
+                <div class="col-md-12 d-flex justify-content-center mt-4">
+                    <div class="col-md-10 d-flex justify-content-center">
+                        <textarea
+                                cols="120"
+                                rows="16"
+                                th:text="${attractions}"
+                                class="form-control"
+                                readonly
+                                style="background-color: #ffffff; color: #212529; font-family: Consolas, monospace; font-size: 14px;"></textarea>
+                    </div>
+                </div>
+
+                <div class="col-md-12 d-flex justify-content-center mt-4 mb-2" style="gap: 12px;">
+                    <a class="btn btn-success px-4" th:href="@{/}">Back to Home</a>
+                    <a class="btn btn-success px-4" th:href="@{/import/json}">Back to Imports</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</th:block>

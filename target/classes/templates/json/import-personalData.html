@@ -1,0 +1,21 @@
+<th:block xmlns:th="http://www.w3.org/1999/xhtml">
+    <div class="container justify-content-center mt-3">
+        <div class="jumbotron mt-3 text-center">
+            <h1>Import Personal Data</h1>
+            <hr class="my-4"/>
+
+            <form th:action="@{/import/personalData}" th:method="POST">
+                <textarea
+                        cols="120"
+                        rows="20"
+                        name="personalData"
+                        th:text="${personalData}"
+                        class="form-control"
+                        readonly
+                        style="background-color: #ffffff; color: #212529; font-family: Consolas, monospace; font-size: 14px;"></textarea>
+                <br/>
+                <input type="submit" class="btn btn-success" value="Import Personal Data"/>
+            </form>
+        </div>
+    </div>
+</th:block>

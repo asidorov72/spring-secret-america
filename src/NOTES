@@ -1,0 +1,11 @@
+Database:
+- Добавени размери на всички текстови колони спрямо максимума
+
+Service:
+- 100/100 без промяна
+
+Import:
+- променено от isPresent на isEmpty. Атракцията няма да е валидна, ако държавата липсва softuni/exam/service/impl/AttractionServiceImpl.java:108
+
+Export:
+- добавен интервал след ID в softuni/exam/models/entity/Attraction.java:79
